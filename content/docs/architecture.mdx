@@ -1,0 +1,28 @@
+---
+title: Architecture
+description: How Zenith leverages Arbitrum Stylus and Rust.
+---
+
+## The Intelligence Layer
+
+As an Arbitrum Stylus project, Zenith possesses technical advantages unmatched by traditional EVM competitors:
+
+* **Execution Speed:** Contract execution latency of 0.4ms (vs. 4.2ms in standard EVM).
+* **Gas Efficiency:** Up to 94% savings through WASM compilation.
+
+### Core Workflow
+
+1. **Monitor:** The protocol continuously pulls APY data from Oracles (Chainlink).
+2. **Calculate:** The Rust engine calculates Positive Carry (determining if the profit from switching platforms > gas costs).
+3. **Execute:** Executes optimal atomic swaps or rebalances across RWA platforms.
+4. **Security:** A Non-custodial architecture. Funds remain in audited smart contracts, never in the team's hands.
+
+## Yield Vaults
+
+Zenith categorizes its investment strategies into three main vaults:
+
+| Vault Name | Underlying Asset | Yield Source | Risk Profile |
+| ---------- | ---------------- | ------------ | ------------ |
+| **Zenith Treasury** | USDC, USDT | Ondo Finance, Mountain Protocol, T-Bills | Low |
+| **Zenith Gold Reserve** | PAXG | Gold-backed lending & staking | Medium (Wealth Preservation) |
+| **Zenith Diversified** | USDC + PAXG | Mixed T-Bills & Commodity | Balanced |

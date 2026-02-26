@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "fumadocs-ui/style.css";
+
+:root {
+  --font-syne: 'Syne', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+  --font-jetbrains: 'JetBrains Mono', monospace;
+}
+
+/* Override fumadocs dark theme colors to match Zenith */
+.dark {
+  --color-fd-background: oklch(0.08 0 0);
+  --color-fd-card: oklch(0.11 0 0);
+  --color-fd-border: oklch(0.18 0 0);
+  --color-fd-primary: oklch(0.78 0.15 85);       /* gold accent */
+  --color-fd-primary-foreground: oklch(0.08 0 0);
+  --color-fd-muted: oklch(0.13 0 0);
+  --color-fd-muted-foreground: oklch(0.55 0 0);
+  --color-fd-accent: oklch(0.78 0.15 85);
+  --color-fd-accent-foreground: oklch(0.08 0 0);
+  --color-fd-popover: oklch(0.11 0 0);
+  --color-fd-sidebar: oklch(0.10 0 0);
+}
+
+body {
+  font-family: var(--font-jakarta);
+  background-color: oklch(0.08 0 0);
+  color: oklch(0.92 0 0);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-syne);
+}
+
+code, pre, kbd {
+  font-family: var(--font-jetbrains) !important;
+}
